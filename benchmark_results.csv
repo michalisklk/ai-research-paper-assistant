@@ -1,0 +1,9 @@
+pipeline,question,faithfulness,answer_relevancy,context_precision,context_recall,latency
+basic,What is Self-RAG?,1.0,0.740053957932168,0.7555555555303703,1.0,9.39031370007433
+advanced,What is Self-RAG?,1.0,0.7287390089937077,0.99999999998,1.0,25.30723549996037
+basic,What are the two types of memory used in the original RAG architecture?,0.875,0.9245364256941224,0.699999999965,1.0,1.7971320999786258
+advanced,What are the two types of memory used in the original RAG architecture?,1.0,0.9245176959235227,0.99999999998,1.0,3.532816000049934
+basic,What is the purpose of query rewriting in RAG?,0.9,0.823488762580631,0.36666666664833336,1.0,1.5882181000197306
+advanced,What is the purpose of query rewriting in RAG?,1.0,0.823488762580631,0.9999999999666667,1.0,3.5014137000543997
+basic,What is the purpose of Ragas?,1.0,0.7097734217355068,0.999999999975,1.0,10.086271599982865
+advanced,What is the purpose of Ragas?,1.0,0.7098551986005127,0.999999999975,1.0,3.7389793000184

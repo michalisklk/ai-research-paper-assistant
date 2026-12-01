@@ -1,0 +1,17 @@
+services:
+  rag:
+    build: .
+    container_name: research-assistant
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./documents:/app/documents
+      - chroma_data:/app/Chroma_db
+
+volumes:
+  chroma_data:

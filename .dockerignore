@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.env
+.env.*
+Chroma_db/
+documents/
+.vscode/
+*.ipynb
